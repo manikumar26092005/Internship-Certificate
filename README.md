@@ -11,3 +11,7 @@
 [Engineering portfolio](https://github.com/manikumar26092005/Project) · [LinkedIn](https://www.linkedin.com/in/mani-kumar-paidipati-ab36493ba)
 
 Certificate summaries are provided for professional reference. Personal student identifiers are intentionally omitted from this README.
+
+## Detailed learning summary
+
+[IoT Systems & Smart Solutions](iot-learning.md)
